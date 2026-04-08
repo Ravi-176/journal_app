@@ -1,16 +1,4 @@
-# journal_app
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1920" height="1080" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/efd5df60-7ba5-47ba-9aa1-21957cff1817" />
+<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/cfd3e9fc-2945-43ed-add1-193a43e4fb05" />
+<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/9f6c3b4a-6443-4bd4-a0ff-39b23f9fb1da" />
